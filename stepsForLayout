@@ -1,0 +1,31 @@
+do the connections go to pin placement and set integrated after right clicking on transistor (properties > parameter > scroll down to body type)
+
+after doing all the connections :- 
+
+GO TO ASSURA 
+Technologies > ..>..>..>till you see install 
+install > FOUNDARY > analog > 45nm - right side assura tech lib 
+press ok 
+
+now go to RUN DRC 
+check technology ->gpdk 45 
+press ok 
+
+NO DRC ERRORS FOUND should be seen popped up
+
+
+
+
+after this RUN LVS (check technology) press ok 
+
+
+after this RUN QUANTUS  :-
+
+ensure :-
+inside setup > output is extracted view 
+inside extraction > extraction type is RC 
+                    ref node is gnd(or GND according to your layout)
+                    Enable HRX checkbox should be un-ticked 
+
+Run it . 
+
