@@ -29,3 +29,10 @@ inside extraction > extraction type is RC
 
 Run it . 
 
+for config file :- 
+
+go to library manager > test schematic > file > new > cell view > type > config 
+after this :
+use template > select new spectre >view schematic (library list should be empty) > click ok > veiw schematic 
+
+in heirarchy window > go to tree view > io  > right click > set instance view > av extracted (open schematic calculate rise and fall time for av extracted and then for schematic)
